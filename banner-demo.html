@@ -8,7 +8,7 @@
       Versi Demo Uji Coba
     </h3>
     <p style="margin:0 0 18px; font-size:15.5px; font-weight:600; line-height:1.5; color:#1f2937;">
-      Ini adalah <strong style="color:#b45309; font-weight:800;">aplikasi demo</strong>. Jika Anda ingin memiliki aplikasi seperti ini dengan nama usaha Anda sendiri, silakan hubungi kami.
+      Aplikasi demo ini berbentuk <strong style="color:#b45309; font-weight:800;">versi web</strong>. Jika Anda beli, akan kami kirimkan <strong style="color:#15803d; font-weight:800;">file APK</strong> (dengan nama usaha Anda) yang bisa langsung diunduh dan dijalankan <strong style="color:#b45309; font-weight:800;">tanpa kuota internet</strong>.
     </p>
     <button type="button" onclick="bukaWaDemo()" style="width:100%; border:none; cursor:pointer; background:#16a34a; color:#ffffff; font-weight:700; font-size:16px; padding:13px 18px; border-radius:12px; margin-bottom:10px; box-shadow:0 4px 10px rgba(22,163,74,0.3);">
       💬 Hubungi Amanda Studio
@@ -34,7 +34,7 @@
   function bukaWaDemo() {
     const nomorWa = '6289602682476';
     const namaApp = document.title || window.location.hostname;
-    const pesan = encodeURIComponent('Halo Amanda Studio, saya tertarik membuat aplikasi seperti demo: ' + namaApp);
+    const pesan = encodeURIComponent('Halo Amanda Studio, saya tertarik membeli versi APK dari demo: ' + namaApp);
     const domainWa = 'wa' + '.me';
     window.open('https://' + domainWa + '/' + nomorWa + '?text=' + pesan, '_blank');
   }
