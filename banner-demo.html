@@ -1,4 +1,4 @@
-<!-- BANNER DEMO 7 DETIK + HITUNG MUNDUR + TOMBOL TUTUP MANUAL + TOMBOL MELAYANG -->
+<!-- BANNER DEMO 9 DETIK + HITUNG MUNDUR + TOMBOL TUTUP MANUAL + TOMBOL MELAYANG -->
 <div id="demoBannerOverlay" style="position:fixed; inset:0; background:rgba(0,0,0,0.72); z-index:9999; display:flex; align-items:center; justify-content:center; padding:18px; transition:opacity 0.4s ease;">
   <div style="background:#ffffff; width:100%; max-width:390px; border-radius:18px; padding:26px 20px; text-align:center; box-shadow:0 14px 34px rgba(0,0,0,0.3); font-family:sans-serif; position:relative;">
     <div style="display:inline-block; background:#fef3c7; color:#92400e; font-size:13px; font-weight:800; padding:6px 14px; border-radius:999px; margin-bottom:12px; letter-spacing:0.5px;">
@@ -17,7 +17,7 @@
       Tutup Sekarang
     </button>
     <div style="font-size:13px; font-weight:700; color:#4b5563;">
-      Menutup otomatis dalam <span id="demoCountdown" style="color:#dc2626; font-weight:800;">7</span> detik...
+      Menutup otomatis dalam <span id="demoCountdown" style="color:#dc2626; font-weight:800;">9</span> detik...
     </div>
   </div>
 </div>
@@ -56,7 +56,7 @@
   }
 
   (function() {
-    let sisaDetik = 7;
+    let sisaDetik = 9;
     const teksDetik = document.getElementById('demoCountdown');
 
     demoTimerInterval = setInterval(function() {
